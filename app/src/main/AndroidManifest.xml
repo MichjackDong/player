@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.youloft.bdlockscreen">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+<application
+        android:allowBackup="true"
+        android:requestLegacyExternalStorage="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name="cn.yanzhonghui.moulo.CacheActivity" />
+        <activity android:name="cn.yanzhonghui.moulo.HolderActivity" />
+
+        <activity android:name="cn.yanzhonghui.moulo.TestActivity" />
+        <activity android:name="cn.yanzhonghui.moulo.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+    <meta-data
+        android:name="com.aliyun.alivc_license.licensekey"
+        android:value="YPfchaETfPP12oaRC7c9d9616b64b4f5db20898e2ad8681f6" />
+    <meta-data
+        android:name="com.aliyun.alivc_license.licensefile"
+        android:value="assets/AliVideoCert.crt" />
+
+    </application>
+
+
+
+</manifest>
